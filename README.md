@@ -62,7 +62,7 @@ pip install ultralytics torch torchvision opencv-python
 Train the model using your dataset configuration:
 
 ```bash
-yolo detect train model=models/improved_yolov8.yaml data=path/to/data.yaml
+yolo detect train model=models/yolov8.yaml data=path/to/data.yaml
 ```
 
 Replace `path/to/data.yaml` with the path to your dataset configuration.
