@@ -1,6 +1,6 @@
 # Improved YOLOv8 for Plant Disease, Pest, and Weed Detection
 
-**YOLO-Agriculture** is an improved YOLOv8-based object detection model developed for identifying plant diseases, pests, and weeds in agricultural images.
+**YOLO-Agriculture** is an improved YOLOv8-based (2023) object detection model developed for identifying plant diseases, pests, and weeds in agricultural images.
 
 ## Overview
 
