@@ -28,7 +28,7 @@ The original C2f backbone blocks and two standard downsampling convolution layer
 ## Project Structure
 
 ```text
-YOLO-Agriculture/
+ultralytics/
 ├── models/
 │   └── v8/
 │      └── yolov8.yaml
