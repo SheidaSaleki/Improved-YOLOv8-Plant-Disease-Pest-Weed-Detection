@@ -58,6 +58,7 @@ jobs:
           model.train()
 
   Benchmarks:
+    if: github.repository == 'ultralytics/ultralytics'
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
@@ -118,6 +119,7 @@ jobs:
           echo "$(cat benchmarks.log)" >> $GITHUB_STEP_SUMMARY
 
   Tests:
+    if: github.repository == 'ultralytics/ultralytics'
     timeout-minutes: 60
     runs-on: ${{ matrix.os }}
     strategy:
